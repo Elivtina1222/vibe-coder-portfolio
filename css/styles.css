@@ -2698,10 +2698,12 @@ h3 {
   letter-spacing: .01em;
 }
 
-.field > label > span,
 .req {
   color: var(--orange-deep);
 }
+
+/* Текст согласия — обычным цветом, оранжевая только звёздочка */
+.checkbox > span { color: inherit; }
 
 .field input,
 .field select,
@@ -3043,6 +3045,7 @@ h3 {
 .cases-lead .lead-form--dark .form-hint { color: rgba(255, 253, 248, .62); }
 
 .lead-form--dark .field > label { color: var(--paper); }
+.lead-form--dark .req { color: var(--orange-bright); }
 .lead-form--dark .checkbox { color: rgba(255, 253, 248, .58); }
 
 .lead-form--dark .field input,

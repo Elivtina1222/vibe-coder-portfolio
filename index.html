@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
+  <link rel="stylesheet" href="css/styles.css?v=20261214c">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -344,22 +344,22 @@
               <input type="hidden" name="service" value="">
               <div class="form-grid">
                 <div class="field">
-                  <label for="sf-name">Как вас зовут <span>*</span></label>
+                  <label for="sf-name">Как вас зовут <span class="req">*</span></label>
                   <input id="sf-name" name="name" type="text" autocomplete="name" placeholder="Имя" maxlength="80" required>
                   <span class="field-error" data-error-for="name"></span>
                 </div>
                 <div class="field">
-                  <label for="sf-contact">Контакт для ответа <span>*</span></label>
+                  <label for="sf-contact">Контакт для ответа <span class="req">*</span></label>
                   <input id="sf-contact" name="contact" type="text" autocomplete="tel" placeholder="Telegram, телефон или e-mail" maxlength="120" required>
                   <span class="field-error" data-error-for="contact"></span>
                 </div>
                 <div class="field field--full">
-                  <label for="sf-task">Коротко о задаче <span>*</span></label>
+                  <label for="sf-task">Коротко о задаче <span class="req">*</span></label>
                   <textarea id="sf-task" name="task" rows="3" placeholder="Например: заявки из Instagram и WhatsApp теряются, нужен один реестр" maxlength="2000" required></textarea>
                   <span class="field-error" data-error-for="task"></span>
                 </div>
                 <div class="field">
-                  <label for="sf-deadline">Желаемый срок <span>*</span></label>
+                  <label for="sf-deadline">Желаемый срок <span class="req">*</span></label>
                   <select id="sf-deadline" name="deadline" required>
                     <option value="" selected disabled>Выберите срок</option>
                     <option>В течение 2 недель</option>
@@ -700,22 +700,22 @@
               <input type="hidden" name="service" value="">
               <div class="form-grid">
                 <div class="field">
-                  <label for="cf-name">Как вас зовут <span>*</span></label>
+                  <label for="cf-name">Как вас зовут <span class="req">*</span></label>
                   <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Имя" maxlength="80" required>
                   <span class="field-error" data-error-for="name"></span>
                 </div>
                 <div class="field">
-                  <label for="cf-contact">Контакт для ответа <span>*</span></label>
+                  <label for="cf-contact">Контакт для ответа <span class="req">*</span></label>
                   <input id="cf-contact" name="contact" type="text" autocomplete="tel" placeholder="Telegram, телефон или e-mail" maxlength="120" required>
                   <span class="field-error" data-error-for="contact"></span>
                 </div>
                 <div class="field field--full">
-                  <label for="cf-task">Какая задача? <span>*</span></label>
+                  <label for="cf-task">Какая задача? <span class="req">*</span></label>
                   <textarea id="cf-task" name="task" rows="3" placeholder="Что сейчас делаете руками и хотите автоматизировать?" maxlength="2000" required></textarea>
                   <span class="field-error" data-error-for="task"></span>
                 </div>
                 <div class="field">
-                  <label for="cf-deadline">Желаемый срок <span>*</span></label>
+                  <label for="cf-deadline">Желаемый срок <span class="req">*</span></label>
                   <select id="cf-deadline" name="deadline" required>
                     <option value="" selected disabled>Выберите срок</option>
                     <option>В течение 2 недель</option>
@@ -916,22 +916,22 @@
               <input type="hidden" name="service" value="">
               <div class="form-grid">
                 <div class="field">
-                  <label for="mf-name">Как вас зовут <span>*</span></label>
+                  <label for="mf-name">Как вас зовут <span class="req">*</span></label>
                   <input id="mf-name" name="name" type="text" autocomplete="name" placeholder="Имя" maxlength="80" required>
                   <span class="field-error" data-error-for="name"></span>
                 </div>
                 <div class="field">
-                  <label for="mf-contact">Контакт для ответа <span>*</span></label>
+                  <label for="mf-contact">Контакт для ответа <span class="req">*</span></label>
                   <input id="mf-contact" name="contact" type="text" autocomplete="tel" placeholder="Telegram, телефон или e-mail" maxlength="120" required>
                   <span class="field-error" data-error-for="contact"></span>
                 </div>
                 <div class="field field--full">
-                  <label for="mf-task">Коротко о задаче <span>*</span></label>
+                  <label for="mf-task">Коротко о задаче <span class="req">*</span></label>
                   <textarea id="mf-task" name="task" rows="4" placeholder="Что происходит сейчас и что хотелось бы изменить? Например: заявки теряются в переписках, нужен один реестр" maxlength="2000" required></textarea>
                   <span class="field-error" data-error-for="task"></span>
                 </div>
                 <div class="field">
-                  <label for="mf-deadline">Желаемый срок <span>*</span></label>
+                  <label for="mf-deadline">Желаемый срок <span class="req">*</span></label>
                   <select id="mf-deadline" name="deadline" required>
                     <option value="" selected disabled>Выберите срок</option>
                     <option>В течение 2 недель</option>
