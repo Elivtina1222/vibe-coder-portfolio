@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# ЗАМЕНИТЕ домен на свой после публикации
+Sitemap: https://vibe-coder.ru/sitemap.xml

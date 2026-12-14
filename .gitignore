@@ -1,0 +1,16 @@
+# Секреты и локальные данные
+.env
+data/*.ndjson
+data/*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Временные файлы
+*.tmp
+.DS_Store
+Thumbs.db
+extract.py
+getimg.py
+spec_dump.txt

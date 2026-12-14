@@ -1,0 +1,11 @@
+﻿.gitignore
+.env
+.env.example
+*.docx
+~$*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+data/*.ndjson
+data/*.log
