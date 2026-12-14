@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 
 # ЗАМЕНИТЕ домен на свой после публикации
-Sitemap: https://vibe-coder.ru/sitemap.xml
+Sitemap: https://vibe-coder-portfolio-production.up.railway.app/sitemap.xml
